@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>إضافة مهمة — منظّم مهام الطلاب</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">📚 منظّم مهام الطلاب</div>
+    <nav class="nav">
+      <a href="index.html">الرئيسية</a>
+      <a href="add.html" class="active">إضافة مهمة</a>
+      <a href="about.html">عن المشروع</a>
+    </nav>
+  </header>
+
+  <main class="main add-page">
+    <div class="card card-large">
+      <h2>أضف مهمة جديدة</h2>
+
+      <form id="addForm" class="form-grid">
+        <label>عنوان المهمة <input id="title" required maxlength="120" placeholder="مثال: مراجعة محاضرة الخوارزميات" /></label>
+
+        <label>التفاصيل <textarea id="desc" rows="4" placeholder="تفاصيل صغيرة..."></textarea></label>
+
+        <label>تاريخ الاستحقاق <input id="dueDate" type="date" /></label>
+
+        <label>أولوية
+          <select id="priority">
+            <option value="low">منخفضة</option>
+            <option value="medium" selected>متوسطة</option>
+            <option value="high">عالية</option>
+          </select>
+        </label>
+
+        <div class="form-actions">
+          <a href="index.html" class="btn outline">العودة</a>
+          <button type="submit" class="btn primary">حفظ المهمة</button>
+        </div>
+      </form>
+    </div>
+  </main>
+
+  <div id="toastAdd" class="toast" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

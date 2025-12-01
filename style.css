@@ -1,0 +1,92 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f3f3;
+    margin: 0;
+    padding: 0;
+    transition: 0.3s;
+}
+
+.dark {
+    background: #181818;
+    color: white;
+}
+
+.container {
+    width: 500px;
+    margin: 20px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 0 10px #aaa;
+    transition: 0.3s;
+}
+
+.dark .container {
+    background: #222;
+    box-shadow: 0 0 10px #000;
+}
+
+h1, h2 {
+    text-align: center;
+}
+
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px;
+    background: #007bff;
+    color: white;
+}
+
+.profile img {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 8px;
+    border: 1px solid #bbb;
+}
+
+button {
+    padding: 10px 15px;
+    border: none;
+    background: #007bff;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #0056b3;
+}
+
+.task {
+    padding: 12px;
+    background: #f8f8f8;
+    margin: 10px 0;
+    border-left: 5px solid #007bff;
+    border-radius: 6px;
+}
+
+.dark .task {
+    background: #333;
+}
+
+.controls {
+    margin-top: 10px;
+}
+
+.controls button {
+    margin-left: 5px;
+}
+
+.top-bar {
+    display: flex;
+    gap: 10px;
+}

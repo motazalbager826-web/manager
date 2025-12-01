@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>مدير المهام الاحترافي</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="profile">
+        <img id="userImage" src="" alt="صورة المستخدم">
+        <div>
+            <h2 id="userName"></h2>
+        </div>
+    </header>
+
+    <div class="container">
+
+        <div class="top-bar">
+            <input type="text" id="search" placeholder="ابحث عن مهمة..." onkeyup="searchTasks()">
+            <button onclick="toggleDark()">الوضع الليلي</button>
+        </div>
+
+        <h1>مدير المهام</h1>
+
+        <div class="form">
+            <input type="text" id="taskTitle" placeholder="عنوان المهمة">
+            <textarea id="taskDesc" placeholder="وصف المهمة"></textarea>
+            <button onclick="addTask()">إضافة مهمة</button>
+        </div>
+
+        <h2>قائمة المهام</h2>
+        <div id="tasksList"></div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
